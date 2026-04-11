@@ -1,20 +1,40 @@
-<<<<<<< HEAD
-# React + Vite
+# 👨‍💻 Vikash Dev — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 About Me
 
-Currently, two official plugins are available:
+I am a frontend developer and UI/UX designer focused on building responsive, user-friendly web applications. I work mainly with modern JavaScript frameworks and aim to create clean, efficient, and scalable interfaces.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Currently, I am improving my development skills by building real-world projects and learning industry-relevant technologies.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Skills
 
-## Expanding the ESLint configuration
+### 💻 Frontend Development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# My-Portfolio
->>>>>>> dbba703dfbb4c240cc133714f8241770d41d4661
+* HTML5, CSS3, JavaScript (ES6+)
+* React.js
+* Next.js
+* Responsive Web Design
+
+### 🎨 UI/UX Design
+
+* Wireframing & Prototyping
+* User Interface Design
+* User Experience Principles
+* Figma (or mention your tool if different)
+
+## 📈 What I’m Working On
+
+* Improving React and Next.js skills
+* Learning advanced JavaScript concepts
+* Building more real-world projects
+
+---
+
+## 🎯 Career Objective
+
+To secure a role where I can contribute to real projects, improve my skills, and grow as a frontend developer in a professional environment.
+
+---
+
