@@ -817,7 +817,7 @@ export default function Portfolio() {
               </div>
             ))}
             <a
-              href="/resume.pdf"
+              href="/VIKASH.MANDAL.pdf"
               download="VIKASHMANDAL.pdf"
               className="btn"
               style={{
